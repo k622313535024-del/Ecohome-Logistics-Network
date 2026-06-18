@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_33800eef065d9fc5e6482af8153944b9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed;
+            bottom: 50px; left: 50px; width: 300px; height: 320px;
+            border:2px solid grey; z-index:9999; font-size:14px;
+            background-color:white; padding: 10px;
+            box-shadow: 3px 3px 5px rgba(0,0,0,0.3);">
+<h4 style="margin-top:0; text-align:center;"><b>Chú thích</b></h4>
+<span style="color:darkred; font-size:24px; vertical-align: middle;">&#9733;</span> <span style="vertical-align: middle;">Nhà máy Eco tại Việt Nam</span><br>
+<span style="color:darkblue; font-size:24px; vertical-align: middle;">&#9733;</span> <span style="vertical-align: middle;">Cụm Hub Trung chuyển Quốc tế</span><br>
+<hr style="margin: 8px 0;">
+<span style="color:blue; font-size:24px; vertical-align: middle;">&#9679;</span> <span style="vertical-align: middle;">Nhà Cung Cấp mặt hàng Thời Trang</span><br>
+<span style="color:brown; font-size:24px; vertical-align: middle;">&#9679;</span> <span style="vertical-align: middle;">Nhà Cung Cấp mặt hàng Nội Thất</span><br>
+<i class="fa fa-truck fa-2x" style="color:lightgray; vertical-align: middle;"></i> <span style="vertical-align: middle;">Nhà Cung Cấp Dynamic Milkrun (Việt Nam)</span><br>
+<hr style="margin: 8px 0;">
+<span style="color:green; font-weight:bold; font-size: 18px; vertical-align: middle;">- - -</span> <b style="vertical-align: middle;">Luồng Nhập: Nguyên vật liệu (RM)</b><br>
+<span style="color:orange; font-weight:bold; font-size: 18px; vertical-align: middle;">&mdash;&mdash;</span> <b style="vertical-align: middle;">Luồng Xuất: Thành phẩm (FP)</b>
+</div>
+    
+            <div class="folium-map" id="map_33800eef065d9fc5e6482af8153944b9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_33800eef065d9fc5e6482af8153944b9 = L.map(
+                "map_33800eef065d9fc5e6482af8153944b9",
+                {
+                    center: [35.0, 65.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ca32462f641cde6d33d520fbcd420dbc = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ca32462f641cde6d33d520fbcd420dbc.addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var marker_7b758807d14a6f43a69c9fbc6a581ce3 = L.marker(
+                [11.0648, 106.619],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_f27611eb05d8662ae67e0a90191e49f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_752de7baedd3c081f3800b5d900a1a22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1219f94c7a05801613d0ad7657e7bca5 = $(`<div id="html_1219f94c7a05801613d0ad7657e7bca5" style="width: 100.0%; height: 100.0%;">EcoHome & Wear JSC HQ (Bình Dương) Cơ sở phân luồng FP đi và RM về</div>`)[0];
+                popup_752de7baedd3c081f3800b5d900a1a22.setContent(html_1219f94c7a05801613d0ad7657e7bca5);
+            
+        
+
+        marker_7b758807d14a6f43a69c9fbc6a581ce3.bindPopup(popup_752de7baedd3c081f3800b5d900a1a22)
+        ;
+
+        
+    
+    
+                marker_7b758807d14a6f43a69c9fbc6a581ce3.setIcon(icon_f27611eb05d8662ae67e0a90191e49f0);
+            
+    
+            var marker_f626963875f44efa47fc1864c43b75fb = L.marker(
+                [51.9225, 4.4791],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_f3a73482f744f7567f905104b418b80b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_482d9a5e59c1d3f5055f89f2592a0126 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_639a8b755f144213c83ef7881676ad84 = $(`<div id="html_639a8b755f144213c83ef7881676ad84" style="width: 100.0%; height: 100.0%;">HUB: EU_Rotterdam Zone 1: Thời Trang Zone 2: Nội Thất</div>`)[0];
+                popup_482d9a5e59c1d3f5055f89f2592a0126.setContent(html_639a8b755f144213c83ef7881676ad84);
+            
+        
+
+        marker_f626963875f44efa47fc1864c43b75fb.bindPopup(popup_482d9a5e59c1d3f5055f89f2592a0126)
+        ;
+
+        
+    
+    
+                marker_f626963875f44efa47fc1864c43b75fb.setIcon(icon_f3a73482f744f7567f905104b418b80b);
+            
+    
+            var poly_line_eecf8586374cf72a55493540082e2ec5 = L.polyline(
+                [[11.0648, 106.619], [51.9225, 4.4791]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_d57b6f2ab7c51f7e9a4610c99459bc42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed6ec09a9118436b938441903bc5a84b = $(`<div id="html_ed6ec09a9118436b938441903bc5a84b" style="width: 100.0%; height: 100.0%;">Luồng Xuất: Thành phẩm (FP)</div>`)[0];
+                popup_d57b6f2ab7c51f7e9a4610c99459bc42.setContent(html_ed6ec09a9118436b938441903bc5a84b);
+            
+        
+
+        poly_line_eecf8586374cf72a55493540082e2ec5.bindPopup(popup_d57b6f2ab7c51f7e9a4610c99459bc42)
+        ;
+
+        
+    
+    
+            var poly_line_6c86341508191d3970b92c0a0ec636f3 = L.polyline(
+                [[51.9225, 4.4791], [11.0648, 106.619]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "10", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_3f5079206d64ab7bebcab650d6c26260 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6747e0a996e154f58b7f2ec4dd7c5315 = $(`<div id="html_6747e0a996e154f58b7f2ec4dd7c5315" style="width: 100.0%; height: 100.0%;">Luồng Nhập: Nguyên vật liệu (RM)</div>`)[0];
+                popup_3f5079206d64ab7bebcab650d6c26260.setContent(html_6747e0a996e154f58b7f2ec4dd7c5315);
+            
+        
+
+        poly_line_6c86341508191d3970b92c0a0ec636f3.bindPopup(popup_3f5079206d64ab7bebcab650d6c26260)
+        ;
+
+        
+    
+    
+            var circle_marker_54fa801b8aa9396e6dacaf3d46f25163 = L.circleMarker(
+                [51.1657, 10.4515],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_a397b3d596354aa416c7dc1c74d1720c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fecd6e2f5615e1e0076b623d97e16f7 = $(`<div id="html_1fecd6e2f5615e1e0076b623d97e16f7" style="width: 100.0%; height: 100.0%;">Supplier: Đức (Germany) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_a397b3d596354aa416c7dc1c74d1720c.setContent(html_1fecd6e2f5615e1e0076b623d97e16f7);
+            
+        
+
+        circle_marker_54fa801b8aa9396e6dacaf3d46f25163.bindPopup(popup_a397b3d596354aa416c7dc1c74d1720c)
+        ;
+
+        
+    
+    
+            var poly_line_de53fe565c8b7dc9fb11c8a442384a79 = L.polyline(
+                [[51.1657, 10.4515], [51.9225, 4.4791]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_355a9e66b763dd9fa6b93ec02390a3cb = L.polyline(
+                [[51.9225, 4.4791], [51.1657, 10.4515]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var circle_marker_e3d1fc83da4fa7ee58819d4418afc30e = L.circleMarker(
+                [51.9194, 19.1451],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_e22edfc048471856b82ccef1f6b65eff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c7b5b28af6077651f34c68162d8e9d2 = $(`<div id="html_5c7b5b28af6077651f34c68162d8e9d2" style="width: 100.0%; height: 100.0%;">Supplier: Ba Lan (Poland) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_e22edfc048471856b82ccef1f6b65eff.setContent(html_5c7b5b28af6077651f34c68162d8e9d2);
+            
+        
+
+        circle_marker_e3d1fc83da4fa7ee58819d4418afc30e.bindPopup(popup_e22edfc048471856b82ccef1f6b65eff)
+        ;
+
+        
+    
+    
+            var poly_line_09621020c6010e0ccea26e8a6d11b62c = L.polyline(
+                [[51.9194, 19.1451], [51.9225, 4.4791]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_3340b10d4dec34abf0c205055782bc2c = L.polyline(
+                [[51.9225, 4.4791], [51.9194, 19.1451]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var circle_marker_78f5b16fb19f1ca6b95d8f4efc77c143 = L.circleMarker(
+                [60.1282, 18.6435],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_6d56b40fb04426ec67236947cb9aa170 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff8d271ff17c66aa12901f6ed6305f43 = $(`<div id="html_ff8d271ff17c66aa12901f6ed6305f43" style="width: 100.0%; height: 100.0%;">Supplier: Thụy Điển (Sweden) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_6d56b40fb04426ec67236947cb9aa170.setContent(html_ff8d271ff17c66aa12901f6ed6305f43);
+            
+        
+
+        circle_marker_78f5b16fb19f1ca6b95d8f4efc77c143.bindPopup(popup_6d56b40fb04426ec67236947cb9aa170)
+        ;
+
+        
+    
+    
+            var poly_line_3807f81ad0fd60cc8849d4795e55f1c7 = L.polyline(
+                [[60.1282, 18.6435], [51.9225, 4.4791]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_3467c16f6638c851c339dc4b89992970 = L.polyline(
+                [[51.9225, 4.4791], [60.1282, 18.6435]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var circle_marker_c5305be74c67360dee64ead30952d9ca = L.circleMarker(
+                [41.8719, 12.5674],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_254e526e484f03f373f882393278900c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d044e67756b14ef65f9758ed1d91d6d3 = $(`<div id="html_d044e67756b14ef65f9758ed1d91d6d3" style="width: 100.0%; height: 100.0%;">Supplier: Ý (Italy) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_254e526e484f03f373f882393278900c.setContent(html_d044e67756b14ef65f9758ed1d91d6d3);
+            
+        
+
+        circle_marker_c5305be74c67360dee64ead30952d9ca.bindPopup(popup_254e526e484f03f373f882393278900c)
+        ;
+
+        
+    
+    
+            var poly_line_7e5a6757b43b39a347c85e2458d25230 = L.polyline(
+                [[41.8719, 12.5674], [51.9225, 4.4791]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_dbe10d2c6684ba7986a926cd676e588b = L.polyline(
+                [[51.9225, 4.4791], [41.8719, 12.5674]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var circle_marker_3fdb4238ea8254e8e34dde697c85f60b = L.circleMarker(
+                [46.2276, 2.2137],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "brown", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_a8b7a10dd939ebb57bc45d99c09efeab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ef51510d6c310889858280957a6a617 = $(`<div id="html_5ef51510d6c310889858280957a6a617" style="width: 100.0%; height: 100.0%;">Supplier: Pháp (France) Ngành: Nội Thất Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_a8b7a10dd939ebb57bc45d99c09efeab.setContent(html_5ef51510d6c310889858280957a6a617);
+            
+        
+
+        circle_marker_3fdb4238ea8254e8e34dde697c85f60b.bindPopup(popup_a8b7a10dd939ebb57bc45d99c09efeab)
+        ;
+
+        
+    
+    
+            var poly_line_ec3cf5b1b815dbedcb1c87c9e8eae8b9 = L.polyline(
+                [[46.2276, 2.2137], [51.9225, 4.4791]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_848e6e910b73d4acc9e4ac26f932f563 = L.polyline(
+                [[51.9225, 4.4791], [46.2276, 2.2137]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var marker_afe2ae211bd7022c3ae6fc1198c164a2 = L.marker(
+                [3.0014, 101.3965],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_1124197078e9eb5ad01771c4d75cd919 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_985d2c5023637c0a99109f8d6368a087 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae06c38434d9d5926ff4300772d5738d = $(`<div id="html_ae06c38434d9d5926ff4300772d5738d" style="width: 100.0%; height: 100.0%;">HUB: ASEAN_PortKlang Zone 1: Thời Trang Zone 2: Nội Thất</div>`)[0];
+                popup_985d2c5023637c0a99109f8d6368a087.setContent(html_ae06c38434d9d5926ff4300772d5738d);
+            
+        
+
+        marker_afe2ae211bd7022c3ae6fc1198c164a2.bindPopup(popup_985d2c5023637c0a99109f8d6368a087)
+        ;
+
+        
+    
+    
+                marker_afe2ae211bd7022c3ae6fc1198c164a2.setIcon(icon_1124197078e9eb5ad01771c4d75cd919);
+            
+    
+            var poly_line_75b7b96946330e4846bb82af5bc26a8c = L.polyline(
+                [[11.0648, 106.619], [3.0014, 101.3965]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_434054da739bae7f9a60139ffcbafc98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ef60c1bc57e2877f4a6f792cd78ed9b = $(`<div id="html_6ef60c1bc57e2877f4a6f792cd78ed9b" style="width: 100.0%; height: 100.0%;">Luồng Xuất: Thành phẩm (FP)</div>`)[0];
+                popup_434054da739bae7f9a60139ffcbafc98.setContent(html_6ef60c1bc57e2877f4a6f792cd78ed9b);
+            
+        
+
+        poly_line_75b7b96946330e4846bb82af5bc26a8c.bindPopup(popup_434054da739bae7f9a60139ffcbafc98)
+        ;
+
+        
+    
+    
+            var poly_line_47ebcb4cc8a2f64b1e0f970c0c1a717a = L.polyline(
+                [[3.0014, 101.3965], [11.0648, 106.619]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "10", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_5a4401597bd9765ae52140a1285a1f45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7202fefbca87cb5b1cf22e5894679755 = $(`<div id="html_7202fefbca87cb5b1cf22e5894679755" style="width: 100.0%; height: 100.0%;">Luồng Nhập: Nguyên vật liệu (RM)</div>`)[0];
+                popup_5a4401597bd9765ae52140a1285a1f45.setContent(html_7202fefbca87cb5b1cf22e5894679755);
+            
+        
+
+        poly_line_47ebcb4cc8a2f64b1e0f970c0c1a717a.bindPopup(popup_5a4401597bd9765ae52140a1285a1f45)
+        ;
+
+        
+    
+    
+            var circle_marker_576673c0612447f56d913c90bf623fe5 = L.circleMarker(
+                [1.3521, 103.8198],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_6ca39d8791656ecb50b02947748096dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_760701fbb84a6de43c17275046cb02e4 = $(`<div id="html_760701fbb84a6de43c17275046cb02e4" style="width: 100.0%; height: 100.0%;">Supplier: Singapore Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_6ca39d8791656ecb50b02947748096dc.setContent(html_760701fbb84a6de43c17275046cb02e4);
+            
+        
+
+        circle_marker_576673c0612447f56d913c90bf623fe5.bindPopup(popup_6ca39d8791656ecb50b02947748096dc)
+        ;
+
+        
+    
+    
+            var poly_line_ed3377c7f156f4d8e0029bca6cd5c9c1 = L.polyline(
+                [[1.3521, 103.8198], [3.0014, 101.3965]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_200211d94fe1acb283f13248cb8f283e = L.polyline(
+                [[3.0014, 101.3965], [1.3521, 103.8198]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var circle_marker_87f44b7a81585a2b8a9e193349508e28 = L.circleMarker(
+                [-6.2088, 106.8456],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_d245a9bdaee189f5e373557a01845e34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f7b058b0fd0cc11b6aebdc3c3b385bd = $(`<div id="html_3f7b058b0fd0cc11b6aebdc3c3b385bd" style="width: 100.0%; height: 100.0%;">Supplier: Indonesia Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_d245a9bdaee189f5e373557a01845e34.setContent(html_3f7b058b0fd0cc11b6aebdc3c3b385bd);
+            
+        
+
+        circle_marker_87f44b7a81585a2b8a9e193349508e28.bindPopup(popup_d245a9bdaee189f5e373557a01845e34)
+        ;
+
+        
+    
+    
+            var poly_line_f8cf2fddd1ad7fd4537ef9949177af7d = L.polyline(
+                [[-6.2088, 106.8456], [3.0014, 101.3965]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_c7040fa27937ad131d65181d20227e4d = L.polyline(
+                [[3.0014, 101.3965], [-6.2088, 106.8456]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var circle_marker_7c850014558f5c3b6d418485b7d738dd = L.circleMarker(
+                [14.5995, 120.9842],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "brown", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_b75b973f0605b2ef5c34b2ee48cc7206 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_18834549d7145caac5d7ed65e379bc88 = $(`<div id="html_18834549d7145caac5d7ed65e379bc88" style="width: 100.0%; height: 100.0%;">Supplier: Philippines Ngành: Nội Thất Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_b75b973f0605b2ef5c34b2ee48cc7206.setContent(html_18834549d7145caac5d7ed65e379bc88);
+            
+        
+
+        circle_marker_7c850014558f5c3b6d418485b7d738dd.bindPopup(popup_b75b973f0605b2ef5c34b2ee48cc7206)
+        ;
+
+        
+    
+    
+            var poly_line_bf103b9b1f21a22f8f9c3f04d2f0e674 = L.polyline(
+                [[14.5995, 120.9842], [3.0014, 101.3965]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_208aacaf829dcd4ff2e66d6690088542 = L.polyline(
+                [[3.0014, 101.3965], [14.5995, 120.9842]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var marker_734d82f2feed98eff455326e82fb3c36 = L.marker(
+                [11.0768, 106.1661],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_03bfcaafff3fabb1cd59f68a3fa5d2d5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_372e52e5ee5262bafcb0ea436767d300 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e68baf8a53b27467ad01ac994a383d28 = $(`<div id="html_e68baf8a53b27467ad01ac994a383d28" style="width: 100.0%; height: 100.0%;">HUB: GMS_MocBai Zone 1: Thời Trang Zone 2: Nội Thất</div>`)[0];
+                popup_372e52e5ee5262bafcb0ea436767d300.setContent(html_e68baf8a53b27467ad01ac994a383d28);
+            
+        
+
+        marker_734d82f2feed98eff455326e82fb3c36.bindPopup(popup_372e52e5ee5262bafcb0ea436767d300)
+        ;
+
+        
+    
+    
+                marker_734d82f2feed98eff455326e82fb3c36.setIcon(icon_03bfcaafff3fabb1cd59f68a3fa5d2d5);
+            
+    
+            var poly_line_3e8c6afefc9d515b0c517bead249aa20 = L.polyline(
+                [[11.0648, 106.619], [11.0768, 106.1661]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_6df490d21b279044fbe79ceb6e256e45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c765914a03b44f7f60b90af7a8df2eb = $(`<div id="html_4c765914a03b44f7f60b90af7a8df2eb" style="width: 100.0%; height: 100.0%;">Luồng Xuất: Thành phẩm (FP)</div>`)[0];
+                popup_6df490d21b279044fbe79ceb6e256e45.setContent(html_4c765914a03b44f7f60b90af7a8df2eb);
+            
+        
+
+        poly_line_3e8c6afefc9d515b0c517bead249aa20.bindPopup(popup_6df490d21b279044fbe79ceb6e256e45)
+        ;
+
+        
+    
+    
+            var poly_line_15231ffe2d93473b705cbbbdbfa34474 = L.polyline(
+                [[11.0768, 106.1661], [11.0648, 106.619]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "10", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_35c3d3060884df556ddb4be89f5738cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a1a5a0f463886bd9107dc14e37d15d0 = $(`<div id="html_8a1a5a0f463886bd9107dc14e37d15d0" style="width: 100.0%; height: 100.0%;">Luồng Nhập: Nguyên vật liệu (RM)</div>`)[0];
+                popup_35c3d3060884df556ddb4be89f5738cf.setContent(html_8a1a5a0f463886bd9107dc14e37d15d0);
+            
+        
+
+        poly_line_15231ffe2d93473b705cbbbdbfa34474.bindPopup(popup_35c3d3060884df556ddb4be89f5738cf)
+        ;
+
+        
+    
+    
+            var circle_marker_337dbb2c8592bbc4504350bae43346e8 = L.circleMarker(
+                [17.9757, 102.6331],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_d0f01eac098e0cbe2e0dc8df9a3ca538 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2561d635607243233ce1ad6492cbe44c = $(`<div id="html_2561d635607243233ce1ad6492cbe44c" style="width: 100.0%; height: 100.0%;">Supplier: Lào (Vientiane) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_d0f01eac098e0cbe2e0dc8df9a3ca538.setContent(html_2561d635607243233ce1ad6492cbe44c);
+            
+        
+
+        circle_marker_337dbb2c8592bbc4504350bae43346e8.bindPopup(popup_d0f01eac098e0cbe2e0dc8df9a3ca538)
+        ;
+
+        
+    
+    
+            var poly_line_0159134853fb3bf015997ba0d3f47785 = L.polyline(
+                [[17.9757, 102.6331], [11.0768, 106.1661]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_f9532f8bf2a3c7730fcc008d0b857aa5 = L.polyline(
+                [[11.0768, 106.1661], [17.9757, 102.6331]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var circle_marker_3563bf27659486f53a4f260430efd66c = L.circleMarker(
+                [13.7563, 100.5018],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "brown", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+        var popup_449c2d2d071e60eb27fa846e16cc9cc0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07cd50ea91c8be2752bc06ffa93fa5b4 = $(`<div id="html_07cd50ea91c8be2752bc06ffa93fa5b4" style="width: 100.0%; height: 100.0%;">Supplier: Thái Lan (Bangkok) Ngành: Nội Thất Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_449c2d2d071e60eb27fa846e16cc9cc0.setContent(html_07cd50ea91c8be2752bc06ffa93fa5b4);
+            
+        
+
+        circle_marker_3563bf27659486f53a4f260430efd66c.bindPopup(popup_449c2d2d071e60eb27fa846e16cc9cc0)
+        ;
+
+        
+    
+    
+            var poly_line_3e4aa8b5c67721e1d0c5f755942e623d = L.polyline(
+                [[13.7563, 100.5018], [11.0768, 106.1661]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var poly_line_2500ed30f5670cfe11e13753dc419e05 = L.polyline(
+                [[11.0768, 106.1661], [13.7563, 100.5018]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var marker_2d8673ef1b1586fb6d788a7d811a885d = L.marker(
+                [21.0285, 105.8542],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_5d1bf1b97ae62dd011e7f81e3a7808a3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0661719e6bed95a5ed194d01fc933701 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8887c7fca401ec8299be2bca882c480 = $(`<div id="html_b8887c7fca401ec8299be2bca882c480" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Hà Nội (Vietnam) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_0661719e6bed95a5ed194d01fc933701.setContent(html_b8887c7fca401ec8299be2bca882c480);
+            
+        
+
+        marker_2d8673ef1b1586fb6d788a7d811a885d.bindPopup(popup_0661719e6bed95a5ed194d01fc933701)
+        ;
+
+        
+    
+    
+                marker_2d8673ef1b1586fb6d788a7d811a885d.setIcon(icon_5d1bf1b97ae62dd011e7f81e3a7808a3);
+            
+    
+            var marker_0cedb6c257ff0b73507fcd7abc497b05 = L.marker(
+                [16.0544, 108.2022],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_af90fe6b19cae975a05758c6cf6feef6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_af08624e97208db4e32f8ead1a95d119 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_192c768498690fa845f612cfd065ff6a = $(`<div id="html_192c768498690fa845f612cfd065ff6a" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Đà Nẵng (Vietnam) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_af08624e97208db4e32f8ead1a95d119.setContent(html_192c768498690fa845f612cfd065ff6a);
+            
+        
+
+        marker_0cedb6c257ff0b73507fcd7abc497b05.bindPopup(popup_af08624e97208db4e32f8ead1a95d119)
+        ;
+
+        
+    
+    
+                marker_0cedb6c257ff0b73507fcd7abc497b05.setIcon(icon_af90fe6b19cae975a05758c6cf6feef6);
+            
+    
+            var marker_66b5b714310d7fe52f00864b43494f68 = L.marker(
+                [10.8231, 106.6297],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_db819cfb5a10258f1d933e653a1a887f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1c458f45647298aa670a88ddec823e89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_292588bdc396b6ea3fb9adf7d9e5b999 = $(`<div id="html_292588bdc396b6ea3fb9adf7d9e5b999" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: TP.HCM (Vietnam) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_1c458f45647298aa670a88ddec823e89.setContent(html_292588bdc396b6ea3fb9adf7d9e5b999);
+            
+        
+
+        marker_66b5b714310d7fe52f00864b43494f68.bindPopup(popup_1c458f45647298aa670a88ddec823e89)
+        ;
+
+        
+    
+    
+                marker_66b5b714310d7fe52f00864b43494f68.setIcon(icon_db819cfb5a10258f1d933e653a1a887f);
+            
+    
+            var marker_ede8850de16c77228b400bd6ac7bcc20 = L.marker(
+                [20.8667, 106.6833],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_659e1743e81d413d704ddefe4ed2ff06 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_92c7697b804b7e965553d888f01c1c28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4e1cb5e6e26177872185dfb87ec9a17 = $(`<div id="html_a4e1cb5e6e26177872185dfb87ec9a17" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Hải Phòng (Vietnam) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_92c7697b804b7e965553d888f01c1c28.setContent(html_a4e1cb5e6e26177872185dfb87ec9a17);
+            
+        
+
+        marker_ede8850de16c77228b400bd6ac7bcc20.bindPopup(popup_92c7697b804b7e965553d888f01c1c28)
+        ;
+
+        
+    
+    
+                marker_ede8850de16c77228b400bd6ac7bcc20.setIcon(icon_659e1743e81d413d704ddefe4ed2ff06);
+            
+    
+            var marker_079159b0c87707132cd4a2c948e49d7c = L.marker(
+                [10.0452, 105.7468],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_1b1b1dfda2cc73d0f922dc6836f884ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cbe66311143b5f777cd8697d8d9c5648 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5610e5be49bbbdabc231493c14a6e901 = $(`<div id="html_5610e5be49bbbdabc231493c14a6e901" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Cần Thơ (Vietnam) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_cbe66311143b5f777cd8697d8d9c5648.setContent(html_5610e5be49bbbdabc231493c14a6e901);
+            
+        
+
+        marker_079159b0c87707132cd4a2c948e49d7c.bindPopup(popup_cbe66311143b5f777cd8697d8d9c5648)
+        ;
+
+        
+    
+    
+                marker_079159b0c87707132cd4a2c948e49d7c.setIcon(icon_1b1b1dfda2cc73d0f922dc6836f884ee);
+            
+    
+            var marker_84ce8865ff87ce51f43638873d6ec6be = L.marker(
+                [11.0, 106.6833],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_168e6ce22444aefacc32bb529ac58e51 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47a24c97c789cf0920e34d62a4448aa9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e39d24f71636f43ef6566103fc677c5a = $(`<div id="html_e39d24f71636f43ef6566103fc677c5a" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Bình Dương (Vietnam) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_47a24c97c789cf0920e34d62a4448aa9.setContent(html_e39d24f71636f43ef6566103fc677c5a);
+            
+        
+
+        marker_84ce8865ff87ce51f43638873d6ec6be.bindPopup(popup_47a24c97c789cf0920e34d62a4448aa9)
+        ;
+
+        
+    
+    
+                marker_84ce8865ff87ce51f43638873d6ec6be.setIcon(icon_168e6ce22444aefacc32bb529ac58e51);
+            
+    
+            var marker_fa3a25be3abaa1adff689130cdb211b7 = L.marker(
+                [10.9579, 106.8242],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_1da48beb68a0faaff5d9726bb9e525e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cb45c871fbe939b9d89c2954dfb5e3eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1233f98dab0ec1238953c1fca9e5f03e = $(`<div id="html_1233f98dab0ec1238953c1fca9e5f03e" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Đồng Nai (Vietnam) Ngành: Thời Trang Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_cb45c871fbe939b9d89c2954dfb5e3eb.setContent(html_1233f98dab0ec1238953c1fca9e5f03e);
+            
+        
+
+        marker_fa3a25be3abaa1adff689130cdb211b7.bindPopup(popup_cb45c871fbe939b9d89c2954dfb5e3eb)
+        ;
+
+        
+    
+    
+                marker_fa3a25be3abaa1adff689130cdb211b7.setIcon(icon_1da48beb68a0faaff5d9726bb9e525e1);
+            
+    
+            var marker_79762cc989b2783627f2d4f65c346ffa = L.marker(
+                [21.1895, 106.0772],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_c985dda5a8a1170ac91ac4933257473b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5cf9337cb24cd2882f56cc08d711be2d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e2f3b81afad7e623cc5bbb181a65a2e = $(`<div id="html_5e2f3b81afad7e623cc5bbb181a65a2e" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Bắc Ninh (Vietnam) Ngành: Nội Thất Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_5cf9337cb24cd2882f56cc08d711be2d.setContent(html_5e2f3b81afad7e623cc5bbb181a65a2e);
+            
+        
+
+        marker_79762cc989b2783627f2d4f65c346ffa.bindPopup(popup_5cf9337cb24cd2882f56cc08d711be2d)
+        ;
+
+        
+    
+    
+                marker_79762cc989b2783627f2d4f65c346ffa.setIcon(icon_c985dda5a8a1170ac91ac4933257473b);
+            
+    
+            var marker_1acb6caf1ba2c92047db56e5434ea7e9 = L.marker(
+                [20.9547, 107.0504],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_5b05df223e5e925454d97701cd2d663a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0778adfe39ec88ac9dd1412ae5dca44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_668bc79e19d69bf6bf786d69722167ba = $(`<div id="html_668bc79e19d69bf6bf786d69722167ba" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Quảng Ninh (Vietnam) Ngành: Nội Thất Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_a0778adfe39ec88ac9dd1412ae5dca44.setContent(html_668bc79e19d69bf6bf786d69722167ba);
+            
+        
+
+        marker_1acb6caf1ba2c92047db56e5434ea7e9.bindPopup(popup_a0778adfe39ec88ac9dd1412ae5dca44)
+        ;
+
+        
+    
+    
+                marker_1acb6caf1ba2c92047db56e5434ea7e9.setIcon(icon_5b05df223e5e925454d97701cd2d663a);
+            
+    
+            var marker_3d8ccc87220547d69b4f0c205e365875 = L.marker(
+                [10.55, 106.4],
+                {
+}
+            ).addTo(map_33800eef065d9fc5e6482af8153944b9);
+        
+    
+            var icon_b9980afe0fd32ae3386cadad83ad4a1f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgray",
+  "iconColor": "white",
+  "icon": "truck",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d20d745359c7c512fae934642ea5047b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2948412aee1221628eeee4010727cb9 = $(`<div id="html_a2948412aee1221628eeee4010727cb9" style="width: 100.0%; height: 100.0%;">Dynamic Milkrun Supplier: Long An (Vietnam) Ngành: Nội Thất Hoạt động: Cung cấp RM & Nhận phân phối FP</div>`)[0];
+                popup_d20d745359c7c512fae934642ea5047b.setContent(html_a2948412aee1221628eeee4010727cb9);
+            
+        
+
+        marker_3d8ccc87220547d69b4f0c205e365875.bindPopup(popup_d20d745359c7c512fae934642ea5047b)
+        ;
+
+        
+    
+    
+                marker_3d8ccc87220547d69b4f0c205e365875.setIcon(icon_b9980afe0fd32ae3386cadad83ad4a1f);
+            
+    
+            map_33800eef065d9fc5e6482af8153944b9.fitBounds(
+                [[-10.0, 0.0], [65.0, 125.0]],
+                {}
+            );
+        
+</script>
+</html>
